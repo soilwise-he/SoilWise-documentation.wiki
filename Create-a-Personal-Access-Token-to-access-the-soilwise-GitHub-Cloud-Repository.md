@@ -1,4 +1,6 @@
-## In order to access the GitHub Cloud Repository yo have to create a Personal Access Token (PAT).
+## Steps to Create a GitHub Personal Access Token (PAT) to access the GitHub Cloud Repository
+
+To create an access token for ghcr.io (GitHub Container Registry), you'll need to create a GitHub Personal Access Token (PAT).
 
 Images are stored under 'Packages'.
 
